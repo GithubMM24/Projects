@@ -1,0 +1,5 @@
+pip install pandas
+pip install re
+pip install joblib
+pip install sentence_transformers
+pip install transformers
